@@ -10,7 +10,7 @@ permalink: /azure.html
 
 ### Structure of the pipeline agent
 
-```
+
 /home/vsts/work/                      ← $(Agent.WorkFolder), example on hosted Linux
 └── 1/                                ← $(Pipeline.Workspace)
     │                                   also $(Agent.BuildDirectory)
@@ -20,4 +20,4 @@ permalink: /azure.html
     ├── b/                            ← $(Build.BinariesDirectory)
     ├── a/                            ← $(Build.ArtifactStagingDirectory)
     └── TestResults/                  ← $(Common.TestResultsDirectory)
-```
+
